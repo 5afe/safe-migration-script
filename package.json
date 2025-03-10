@@ -1,0 +1,26 @@
+{
+  "name": "safe-migration-script",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "migrate:L1": "ts-node ./src/migrate.ts migrateSingleton",
+    "migrate:L2": "ts-node ./src/migrate.ts migrateL2Singleton",
+    "migrate:L1:withFH": "ts-node ./src/migrate.ts migrateWithFallbackHandler",
+    "migrate:L2:withFH": "ts-node ./src/migrate.ts migrateL2WithFallbackHandler"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "LGPL-3.0-only",
+  "description": "",
+  "dependencies": {
+    "@safe-global/protocol-kit": "^5.2.4",
+    "@safe-global/types-kit": "^1.0.4",
+    "dotenv": "^16.4.7",
+    "viem": "^2.23.9"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  }
+}
