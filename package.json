@@ -17,7 +17,7 @@
     "@safe-global/protocol-kit": "^5.2.4",
     "@safe-global/types-kit": "^1.0.4",
     "dotenv": "^16.4.7",
-    "viem": "^2.23.9"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "ts-node": "^10.9.2",
